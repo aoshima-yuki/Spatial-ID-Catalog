@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:36:13.626715Z",
+  "generated_at": "2026-12-08T10:01:48.148815Z",
   "repo_count": 42,
   "repos": [
     {
@@ -159,7 +159,7 @@
         "node_id": "MDc6TGljZW5zZTA="
       },
       "fork": false,
-      "open_issues_count": 10,
+      "open_issues_count": 8,
       "watchers_count": 2,
       "forks_count": 0
     },
@@ -313,7 +313,7 @@
         "node_id": "MDc6TGljZW5zZTIx"
       },
       "fork": false,
-      "open_issues_count": 29,
+      "open_issues_count": 32,
       "watchers_count": 1,
       "forks_count": 2
     },
