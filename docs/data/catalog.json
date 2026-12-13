@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T13:53:54.432379Z",
+  "generated_at": "2026-12-13T11:57:46.817400Z",
   "repo_count": 42,
   "repos": [
     {
@@ -53,8 +53,8 @@
       "url": "https://github.com/Project-PLATEAU/PLATEAU-TwinLink",
       "description": "3D都市モデル・BIMモデル・空間IDを連携させ、都市計画・建築設計情報を可視化するツール",
       "language": "C++",
-      "stars": 5,
-      "updated_at": "2026-05-19T06:43:13Z",
+      "stars": 6,
+      "updated_at": "2026-12-12T15:12:46Z",
       "topics": [
         "citygml",
         "plateau-usecase"
@@ -68,8 +68,8 @@
       },
       "fork": false,
       "open_issues_count": 0,
-      "watchers_count": 5,
-      "forks_count": 3
+      "watchers_count": 6,
+      "forks_count": 4
     },
     {
       "name": "Kasane",
@@ -159,7 +159,7 @@
         "node_id": "MDc6TGljZW5zZTA="
       },
       "fork": false,
-      "open_issues_count": 5,
+      "open_issues_count": 2,
       "watchers_count": 2,
       "forks_count": 0
     },
@@ -313,7 +313,7 @@
         "node_id": "MDc6TGljZW5zZTIx"
       },
       "fork": false,
-      "open_issues_count": 29,
+      "open_issues_count": 34,
       "watchers_count": 1,
       "forks_count": 2
     },
