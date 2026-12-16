@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:37:52.260250Z",
+  "generated_at": "2026-12-16T11:11:50.243117Z",
   "repo_count": 42,
   "repos": [
     {
@@ -128,6 +128,32 @@
       "forks_count": 3
     },
     {
+      "name": "quad-hexer",
+      "full_name": "sanak/quad-hexer",
+      "url": "https://github.com/sanak/quad-hexer",
+      "description": "A library for converting between quad and hex representations of geocodes.",
+      "language": "TypeScript",
+      "stars": 2,
+      "updated_at": "2026-12-16T00:52:32Z",
+      "topics": [
+        "geocode",
+        "quadkey",
+        "s2geometry",
+        "spatial-id"
+      ],
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "fork": false,
+      "open_issues_count": 0,
+      "watchers_count": 2,
+      "forks_count": 0
+    },
+    {
       "name": "spatial-ide",
       "full_name": "christopherdonini/spatial-ide",
       "url": "https://github.com/christopherdonini/spatial-ide",
@@ -159,7 +185,7 @@
         "node_id": "MDc6TGljZW5zZTA="
       },
       "fork": false,
-      "open_issues_count": 2,
+      "open_issues_count": 1,
       "watchers_count": 2,
       "forks_count": 0
     },
@@ -327,32 +353,6 @@
       "updated_at": "2026-09-16T01:58:34Z",
       "topics": [],
       "license": null,
-      "fork": false,
-      "open_issues_count": 0,
-      "watchers_count": 1,
-      "forks_count": 0
-    },
-    {
-      "name": "quad-hexer",
-      "full_name": "sanak/quad-hexer",
-      "url": "https://github.com/sanak/quad-hexer",
-      "description": "A library for converting between quad and hex representations of geocodes.",
-      "language": "TypeScript",
-      "stars": 1,
-      "updated_at": "2025-08-31T09:29:59Z",
-      "topics": [
-        "geocode",
-        "quadkey",
-        "s2geometry",
-        "spatial-id"
-      ],
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit",
-        "node_id": "MDc6TGljZW5zZTEz"
-      },
       "fork": false,
       "open_issues_count": 0,
       "watchers_count": 1,
