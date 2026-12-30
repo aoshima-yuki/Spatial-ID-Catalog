@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T06:08:35.371355Z",
-  "repo_count": 43,
+  "generated_at": "2026-12-30T05:14:10.795985Z",
+  "repo_count": 42,
   "repos": [
     {
       "name": "javascript-sdk",
@@ -206,7 +206,7 @@
         "node_id": "MDc6TGljZW5zZTEz"
       },
       "fork": false,
-      "open_issues_count": 1,
+      "open_issues_count": 0,
       "watchers_count": 2,
       "forks_count": 0
     },
@@ -444,27 +444,6 @@
       "open_issues_count": 4,
       "watchers_count": 0,
       "forks_count": 1
-    },
-    {
-      "name": "omo-spatial-ide-build",
-      "full_name": "omoresearch/omo-spatial-ide-build",
-      "url": "https://github.com/omoresearch/omo-spatial-ide-build",
-      "description": "Build mirror of omoresearch/omo-spatial-ide (non-fork, used only for GitHub Actions release builds)",
-      "language": "TypeScript",
-      "stars": 0,
-      "updated_at": "2026-11-12T15:34:27Z",
-      "topics": [],
-      "license": {
-        "key": "epl-2.0",
-        "name": "Eclipse Public License 2.0",
-        "spdx_id": "EPL-2.0",
-        "url": "https://api.github.com/licenses/epl-2.0",
-        "node_id": "MDc6TGljZW5zZTMy"
-      },
-      "fork": false,
-      "open_issues_count": 0,
-      "watchers_count": 0,
-      "forks_count": 0
     },
     {
       "name": "Spatial-ID-Catalog",
